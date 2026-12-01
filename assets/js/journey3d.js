@@ -104,7 +104,7 @@
       summary: "Joined the akaOCR team in Quy Nhơn for a 3-month internship focused on industrial document layout and table analysis.",
       lessonTitle: "My Contribution",
       lesson: "Designed the solution architecture, manually annotated invoice datasets, and ran iterative training experiments.",
-      u: 38
+      u: 34
     },
     "pj-akaocr": {
       stageIdx: 0,
@@ -114,7 +114,7 @@
       summary: "Trained Table Transformer (TaTR) models on hand-labeled invoice tables inside the akaOCR pipeline.",
       lessonTitle: "Result",
       lesson: "Surpassed 80% mAP on complex invoice table recognition through clean annotation standards and architecture tuning.",
-      u: 46,
+      u: 50,
       href: "index.html#projects"
     },
     "pj-beer": {
@@ -894,7 +894,7 @@
     g.add(base, stand, screenGroup);
 
     const topMarker = new THREE.Object3D();
-    topMarker.position.set(0, 3.6, 0);
+    topMarker.position.set(0, 3.85, 0);
     g.add(topMarker);
     g.userData.topMarker = topMarker;
 
@@ -1125,15 +1125,16 @@
     labelAnchors.push({ key: "place-fpt", text: "FPT University · 2021–2025", kind: "place", spotId: "ms-fpt", obj: fptCampus.userData.topMarker, u: 20 });
 
     const qnKiosk = buildKiosk(M, PAL.oceanBright);
-    qnKiosk.position.copy(rpos(38, 7.5));
+    qnKiosk.position.copy(rpos(34, 7.5));
     qnKiosk.rotation.y = FACE_Y;
-    registerGrow(qnKiosk, 38, 1, true);
-    labelAnchors.push({ key: "ms-quynhon", text: "FPT AI Quy Nhơn · 2023", kind: "tap", spotId: "ms-quynhon", obj: qnKiosk.userData.topMarker, u: 38 });
+    registerGrow(qnKiosk, 34, 1, true);
+    labelAnchors.push({ key: "ms-quynhon", text: "FPT AI Quy Nhơn · 2023", kind: "tap", spotId: "ms-quynhon", obj: qnKiosk.userData.topMarker, u: 34 });
 
-    const akaPinObj = new THREE.Object3D();
-    akaPinObj.position.copy(rpos(46, 7.5)).setY(4.4);
-    scene.add(akaPinObj);
-    labelAnchors.push({ key: "pj-akaocr", text: "akaOCR · TaTR > 80%", kind: "pin", spotId: "pj-akaocr", obj: akaPinObj, u: 46 });
+    const akaKiosk = buildKiosk(M, PAL.oceanMid);
+    akaKiosk.position.copy(rpos(50, 7.5));
+    akaKiosk.rotation.y = FACE_Y;
+    registerGrow(akaKiosk, 50, 1, true);
+    labelAnchors.push({ key: "pj-akaocr", text: "akaOCR · TaTR > 80%", kind: "pin", spotId: "pj-akaocr", obj: akaKiosk.userData.topMarker, u: 50 });
 
     const beerKiosk = buildKiosk(M, PAL.gold);
     beerKiosk.position.copy(rpos(60, -7.8));
@@ -1203,7 +1204,7 @@
     const claimed = [];
     // Protect landmark footprints
     [
-      [20, -10.5, 7.5], [38, 7.5, 4.5], [60, -7.8, 4.5], [98, -10.5, 7.5], [102, 22, 14.5],
+      [20, -10.5, 7.5], [34, 7.5, 4.5], [50, 7.5, 4.5], [60, -7.8, 4.5], [98, -10.5, 7.5], [102, 22, 14.5],
       [122, -7.5, 4.5], [156, 7.5, 4.5], [170, -10.5, 7.5], [182, 7.5, 4.5],
       [218, -9.5, 6], [236, 9.5, 6], [252, -9.0, 6]
     ].forEach(([u, off, rad]) => {

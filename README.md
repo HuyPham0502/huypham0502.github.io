@@ -3,7 +3,7 @@
 Personal academic portfolio and interactive 3D scrollytelling research journey for **Phạm Anh Huy (AI Engineer)**, hosted on GitHub Pages at [huypham0502.github.io](https://huypham0502.github.io).
 
 ## ✨ Highlights
-* **Home (`index.html`)**: Clean editorial sections (`01 About`, `02 Research Journey Teaser`, `03 Featured Projects`, `04 Academic & Language Milestones`, `05 Research Outlook`) with a frozen glassmorphic navbar.
+* **Home (`index.html`)**: Clean editorial sections (`01 About`, `02 Experience Journey`, `03 Featured Projects`, `04 Academic Milestones`, `05 Research Outlook`) with a frozen glassmorphic navbar.
 * **Interactive Scrollytelling Journey (`journey.html`)**: Scroll-driven 3D Three.js world starring an animated Chibi character with 3 career outfits across 4 stages (`2021–Early 2025` FPT University, akaOCR & Saigon Beer YOLOv8n $\rightarrow$ `2025–2026` Institute of Coastal and Offshore Engineering & TOEIC 4-Skills $\rightarrow$ `06.2026–Present` AI VIET NAM, Dendrite Intelligence Lab & PyTorch VLM $\rightarrow$ `Future` M.Sc. & Multimodal AI Research).
 
 ---
